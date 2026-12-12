@@ -13,7 +13,7 @@ A classic 2D Breakout arcade game built from scratch in Python using **Tkinter**
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git https://github.com/nerurora-collab/breakout/
    cd breakout
    ```
 
